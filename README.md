@@ -1,2 +1,2 @@
 # Sistema de cadastro
-Projeto academico do qual fiquei responsavel por desenvolver a parte de cadastro do nosso aplicativo
+Projeto acadêmico desenvolvido em equipe, no qual fui responsável pela implementação do sistema de cadastro de usuários, utilizando Python e armazenamento de dados em JSON.
